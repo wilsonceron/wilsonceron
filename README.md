@@ -9,6 +9,7 @@ Remote worldwide, EU citizen, available for EU hours.
 ## Featured work
 
 - [local-slm-incident-triage](https://github.com/wilsonceron/local-slm-incident-triage) — Cyber incident triage with local small language models on a 6 GB GPU, JSON Schema output, compared against a regex baseline. [Site](https://wilsonceron.github.io/local-slm-incident-triage/)
+- [llm-inventory-mcp](https://github.com/wilsonceron/llm-inventory-mcp) — Inventory control by talking to a local LLM: typed MCP tools over MySQL, with preview-confirm writes, operator/admin roles, idempotency and a transactional audit trail. Validated end to end with MySQL and Ollama. [Site](https://wilsonceron.github.io/llm-inventory-mcp/)
 - [xmpp-it-ops-bot](https://github.com/wilsonceron/xmpp-it-ops-bot) — Chat-ops bot that ran internal IT operations in production (2023–2025): role-authorized commands for directory groups, firewall IP lists, VPN and USB grants, patch reporting and Wi-Fi vouchers, every command audited. [Site](https://wilsonceron.github.io/xmpp-it-ops-bot/)
 - [short-text-topic-modeling](https://github.com/wilsonceron/short-text-topic-modeling) — Graph-based topic modeling for short text, compared with LDA and LSA. PhD research code, cleaned and documented. [Site](https://wilsonceron.github.io/short-text-topic-modeling/)
 - [vape-twitter-analysis](https://github.com/wilsonceron/vape-twitter-analysis) — E-cigarettes on Twitter: 194k tweets, link classification, LSA topics and image labels. [Site](https://wilsonceron.github.io/vape-twitter-analysis/)
